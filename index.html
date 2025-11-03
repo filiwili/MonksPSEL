@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>.monks - Landing Page Completa</title>
+  
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+ 
+  <header class="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="logo">.monks</a>
+      
+      <button class="mobile-menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      
+      <ul class="nav-links">
+        <li><a href="#products">Categoria 1</a></li>
+        <li><a href="#gallery">Categoria 2</a></li>
+        <li><a href="#tags">Categoria 3</a></li>
+        <li><a href="#forms-box">Categoria 4</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <div class="mobile-menu-overlay">
+    <div class="menu-pink-section">
+      <ul class="mobile-categories">
+        <li><a href="#products">Categoria 1</a></li>
+        <li><a href="#gallery">Categoria 2</a></li>
+        <li><a href="#tags">Categoria 3</a></li>
+        <li><a href="#forms-box">Categoria 4</a></li>
+      </ul>
+    </div>
+    <div class="menu-gray-section">
+      <div class="back-container" role="button" tabindex="0" aria-label="Fechar menu">
+        <img src="img/back.png" alt="Voltar" class="back-image" loading="lazy" />
+        <svg class="back-arrow-svg" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <path class="back-arrow-path" d="M100,150 C200,70 260,120 260,150 C260,180 200,230 150,230 S40,180 40,150 L40,130 L40,100" fill="none" stroke="#000" stroke-width="2"/>
+          <polygon class="back-arrow-head" points="45,95 40,85 35,95" fill="#000"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Lorem ipsum dolor sit amet consectetur</h1>
+      <p class="hero-description">
+        Lorem ipsum dolor sit amet consectetur. Semper orci adipiscing faucibus
+        sit scelerisque quis commodo aenean viverra
+      </p>
+
+      <div class="scroll-container">
+        <img src="img/scroll.png" alt="Ícone de scroll" class="scroll-image" loading="lazy" />
+        <svg class="arrow-svg" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <path class="arrow-path" d="M200,150 C100,230 40,180 40,150 C40,120 100,70 150,70 S260,120 260,150 L260,200 L260,230" fill="none" stroke="white" stroke-width="2"/>
+          <polygon class="arrow-head" points="255,215 260,225 265,215" fill="white"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <picture>
+        <source media="(max-width: 1023px)" srcset="img/logomobile.webp">
+        <source media="(min-width: 1024px)" srcset="img/logo.png">
+        <img src="img/logo.png" alt="Logo da empresa .monks" loading="lazy" />
+      </picture>
+    </div>
+  </section>
+
+
+  <section id="products" class="section products-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h1>Lorem ipsum dolor sit amet consectetur</h1>
+        <p>Lorem ipsum dolor sit amet consectetur. Semper orci adipiscing faucibus sit scelerisque quis commodo</p>
+      </div>
+
+      <div class="products-list">
+        <article class="product-card fade-in">
+          <div class="product-image-wrapper">
+            <img src="img/imagem-cidade1.png" alt="Produto 1" loading="lazy" class="product-image" />
+          </div>
+          <div class="product-content">
+            <div class="product-info">
+              <h2>Lorem ipsum dolor</h2>
+              <p>Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card fade-in">
+          <div class="product-image-wrapper">
+            <img src="img/imagem-cidade2.png" alt="Produto 2" loading="lazy" class="product-image" />
+          </div>
+          <div class="product-content">
+            <div class="product-info">
+              <h2>Lorem ipsum dolor</h2>
+              <p>Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card fade-in">
+          <div class="product-image-wrapper">
+            <img src="img/imagem-cidade3.png" alt="Produto 3" loading="lazy" class="product-image" />
+          </div>
+          <div class="product-content">
+            <div class="product-info">
+              <h2>Lorem ipsum dolor</h2>
+              <p>Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card fade-in">
+          <div class="product-image-wrapper">
+            <img src="img/imagem-cidade4.png" alt="Produto 4" loading="lazy" class="product-image" />
+          </div>
+          <div class="product-content">
+            <div class="product-info">
+              <h2>Lorem ipsum dolor</h2>
+              <p>Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="gallery" class="section gallery-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h1>Lorem ipsum dolor sit amet consectetur</h1>
+        <p>Lorem ipsum dolor sit amet consectetur. Semper orci adipiscing faucibus sit scelerisque quis commodo</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item fade-in">
+          <img src="img/imagem-cidade5.png" alt="Vista panorâmica da cidade 2" loading="lazy" />
+        </figure>
+
+        <figure class="gallery-item fade-in">
+          <img src="img/imagem-cidade6.png" alt="Vista panorâmica da cidade 3" loading="lazy" />
+        </figure>
+      </div>
+      
+      <figure class="gallery-item gallery-featured fade-in">
+        <img src="img/imagem-cidade7.png" alt="Vista panorâmica da cidade 1" loading="lazy" />
+      </figure>
+    </div>
+  </section>
+
+
+  <section id="app" class="section app-section">
+    <div class="section-container">
+      <div class="app-card">
+        <div class="app-card-inner">
+          <h1 class="app-title">Lorem ipsum dolor sit amet consectetur</h1>
+          <p class="app-copy">Lorem ipsum dolor sit amet consectetur. Semper orci adipiscing faucibus sit scelerisque quis commodo aenean viverra</p>
+
+          <div class="store-buttons">
+            <a class="store-btn appstore" href="#" aria-label="Disponível na App Store">
+              <img src="img/loja-appstore.png" alt="App Store" loading="lazy" />
+              <span>Disponível na<br/><strong>App Store</strong></span>
+            </a>
+
+            <a class="store-btn googleplay" href="#" aria-label="DISPONÍVEL NO Google Play">
+              <img src="img/loja-googleplay.png" alt="Google Play" loading="lazy" />
+              <span>DISPONÍVEL NO<br/><strong>Google Play</strong></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="tags" class="section tag-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h1 class="tags-title">Lorem ipsum dolor sit amet consectetur</h1>
+      </div>
+
+      <div class="tags-list" aria-label="Lista de categorias">
+        <button class="tag">Perfumaria</button>
+        <button class="tag">Corpo e banho</button>
+        <button class="tag">Hidratante</button>
+        <button class="tag">Desodorante</button>
+        <button class="tag">Cabelos</button>
+        <button class="tag">Maquiagem</button>
+        <button class="tag">Rosto</button>
+        <button class="tag">Casa</button>
+        <button class="tag">Infantil</button>
+        <button class="tag">Shampoo</button>
+        <button class="tag">Sabonete</button>
+        <button class="tag">Body splash</button>
+        <button class="tag">Óleo corporal</button>
+        <button class="tag">Corretivo</button>
+        <button class="tag">Proteção solar</button>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="cards" class="section card-section">
+    <div class="section-container">
+      <div class="cards-list">
+        <article class="card fade-in">
+          <div class="card-inner">
+            <h2 class="card-title">Lorem ipsum dolor sit amet</h2>
+            <p class="card-text">Lorem ipsum dolor sit amet consectetur. Semper orci adipiscing faucibus sit scelerisque quis commodo aenean viverra.</p>
+            <button class="card-cta">Lorem ipsum</button>
+          </div>
+        </article>
+
+        <article class="card fade-in">
+          <div class="card-inner">
+            <h2 class="card-title">Lorem ipsum dolor sit amet</h2>
+            <p class="card-text">Lorem ipsum dolor sit amet consectetur. Semper orci adipiscing faucibus sit scelerisque quis commodo aenean viverra.</p>
+            <button class="card-cta">Lorem ipsum</button>
+          </div>
+        </article>
+
+        <article class="card fade-in">
+          <div class="card-inner">
+            <h2 class="card-title">Lorem ipsum dolor sit amet</h2>
+            <p class="card-text">Lorem ipsum dolor sit amet consectetur. Semper orci adipiscing faucibus sit scelerisque quis commodo aenean viverra.</p>
+            <button class="card-cta">Lorem ipsum</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="forms-box" class="section forms-box-section">
+    <div class="forms-box">
+      <div class="forms-box__illustration">
+        <img src="img/happugy.png" alt="Ilustração de pessoa usando computador" loading="lazy" />
+      </div>
+
+      <div class="forms-box__content">
+        <h2>Lorem ipsum dolor sit amet consectetur</h2>
+        <p>Lorem ipsum dolor sit amet consectetur. Semper orci adipiscing faucibus sit scelerisque</p>
+        <small>*Lorem ipsum dolor sit amet consectetur</small>
+
+        <form id="secure-form">
+          <input type="text" name="categoria1" placeholder="Categoria*" required>
+          <input type="text" name="categoria2" placeholder="Categoria">
+          <input type="text" name="categoria3" placeholder="Categoria*" required>
+          <input type="text" name="categoria4" placeholder="Categoria">
+
+          <div class="security-check">
+            <label>Verificação de segurança</label>
+            <div class="security-operation-container">
+              <div class="security-operation-bg">
+                <span id="num1">427</span>
+                <span>+</span>
+                <span id="num2">628</span>
+                <span>=</span>
+              </div>
+              <input type="number" id="answer" placeholder="Resultado*" required class="result-input">
+            </div>
+            <p id="validation-message"></p>
+          </div>
+
+          <button type="submit" class="btn-primary mobile-btn">Lorem ipsum</button>
+        </form>
+      </div>
+
+      <footer class="forms-box__footer">
+        <div class="social-icons">
+          <img src="img/instagram.png" alt="Instagram" loading="lazy" />
+          <img src="img/whatsapp.png" alt="WhatsApp" loading="lazy" />
+          <img src="img/twitter.png" alt="Twitter" loading="lazy" />
+          <img src="img/facebook.png" alt="Facebook" loading="lazy" />
+        </div>
+
+        <h3>Lorem ipsum dolor sit amet</h3>
+        <div class="footer-links">
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+          <a href="#">Lorem ipsum</a>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
